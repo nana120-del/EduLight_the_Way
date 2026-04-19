@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+
+    <!-- css file-->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Main heading -->
+<h2>Join EduLight</h2>
+
+<!-- form w/ onsubmit event that calls validateForm() -->
+<!-- returning false prevents page reload if validation fails -->
+<form onsubmit="return validateForm()">
+
+<!-- Full Name input -->
+<label id="labell">Full Name:</label>
+<input type="text" id="fullName" onblur="validateForm()">
+<!-- Span for displaying error message -->
+<span id="nameError"></span><br>
+
+<!-- Birthdate input -->
+<label>Birthdate:</label>
+<input type="date" id="birthdate">
+<span id="birthError"></span><br>
+
+<!-- Sex-->
+<label>Sex:</label>
+<input type="radio" name="sex" value="male">Male
+<input type="radio" name="sex" value="female">Female
+<span id="sexError"></span><br>
+
+<!-- Email  -->
+<label>Email:</label>
+<input type="email" id="email">
+<span id="emailError"></span><br>
+
+
+<!-- Username -->
+<label>Username:</label>
+<input type="text" id="username">
+<span id="userError"></span><br>
+
+<!-- Password-->
+<label>Password:</label>
+<input type="password" id="password">
+<span id="passError"></span><br>
+
+<!-- Confirm Password -->
+<label>Confirm Password:</label>
+<input type="password" id="confirmPassword">
+<span id="confirmError"></span><br>
+
+
+<!-- Dropdownn -->
+<label>Favorite Subject:</label>
+<select id="subject">
+    <option value="">choose :></option>
+    <option value="math">Math</option>
+    <option value="science">Science</option>
+    <option value="english">English</option>
+    <option value="arts">Arts</option>
+    <option value="physical education">Physical Education</option>
+    <option value="health">Health</option>
+    <option value="social studies">Social Studies</option>
+    <option value="Music">Music</option>
+</select>
+<span id="subjectError"></span><br>
+
+<!--  question -->
+<label>Learning Preferences:</label>
+<input type="checkbox" name="learning" value="videos">Videos
+<input type="checkbox" name="learning" value="reading">Reading
+<input type="checkbox" name="learning" value="practice">Practice
+<span id="learningError"></span><br>
+
+<!-- Radio button question -->
+<label>Study Hours per Week:</label>
+<input type="radio" name="hours" value="1-5">1-5
+<input type="radio" name="hours" value="6-10">6-10
+<span id="hoursError"></span><br>
+
+<!-- Edulight the way now -->
+<button type="submit">EduLight the Way Now !!</button>
+
+<!-- Success message display -->
+<p id="successMessage"></p>
+
+</form>
+
+<!-- link back to homepage -->
+<a href="https://nana120-del.github.io/EduLight-the-Way/aboutus.html">Back to Homepage</a>
+
+<!-- Javascript file -->
+<script src="script.js"></script>
+
+</body>
+</html>

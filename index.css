@@ -1,0 +1,151 @@
+body {
+    background-color: #f5f5f5; 
+    color: #222222; 
+    margin: 0 auto;
+    text-align: justify;
+}
+/*for better readability*/
+p {
+    font-family: 'Inter', sans-serif;
+}
+
+
+/*nav*/
+
+nav.topnav {
+    display: flex;
+    margin: auto;
+    background-color: #1F618D;
+    padding: 14px 16px;
+}
+
+nav {
+    margin: 0;
+    justify-content: center;
+    display: flex;
+}
+
+nav.topnav a {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    margin: 0 40px; 
+    padding: 5px 5px; 
+    border-radius: 6px; 
+}
+
+
+nav.topnav a:hover {
+    color: #1F618D;
+    background-color: #f5f5f5;
+
+
+}
+
+nav.topnav a.home {
+    background-color: #5a85a2;
+}
+
+#logo { 
+    height: 60px; 
+    margin-top: 5px; 
+}
+
+header { 
+    margin: 0 auto; 
+    text-align: center; 
+    border: 2.5px solid #184b6d;
+    padding-bottom: 10px;
+}
+
+#headerr { 
+    color: #184b6d; 
+}
+
+/* SCROLL stuff */
+
+.scroll-container {
+    display: flex;
+}
+
+.scroll-container img {
+    width: 50%;
+    height: 180px;
+    border: 10px solid #5a85a2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scroll-container :nth-child(odd) {
+    border: 10px solid #184b6d;
+}
+
+.scroll-container img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin: 0 auto; 
+    text-align: center; 
+    color: #184b6d; 
+    padding-top: 18px;
+    padding-bottom: 15px;
+}
+
+/* articlez and sections*/
+
+article, .rawr, #done {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px 30px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    line-height: 1.5;
+}
+
+/*tablelel*/
+
+table {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+thead {
+    background-color: #184b6d;
+    color: #f5f5f5;
+}
+
+table tr, thead, tbody, td {
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+tr:hover {
+    background-color: #bcdcf2;
+}
+
+/*footooer*/
+
+footer {
+    background-color: #184b6d;
+    color: #f5f5f5;
+    padding: 10px;
+    line-height: 1.2;
+}
+
+/*i duno random for better styling*/
+
+b {
+    color: chocolate;
+}
+/*another transform*/
+.scroll-container img:hover {
+    transform: scale(1.03) rotate(2deg); 
+}

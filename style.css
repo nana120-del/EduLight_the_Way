@@ -1,0 +1,79 @@
+
+body {
+    background-color: #f4f8fb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* title */
+h2 {
+    background-color: #1F618D;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+
+/*container */
+form {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #1F618D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #3399ff;
+}
+
+/* Error messages */
+span {
+    color: red;
+    font-size: 12px;
+}
+
+/* Success message */
+#successMessage {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* link */
+a {
+    display: block;
+    margin-top: 20px;
+    color: #4da6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
